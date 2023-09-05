@@ -1,12 +1,10 @@
 ```js
 store = {
   session: {},
-  spotsState: [
+  spotsState: 
       {
-        spots: [{spotData}],
+        spots: [{spotData1}, {spotData2}],
       },
-    },
-  ]
     singleSpot: {
       spotData,
       SpotImages: [imagesData],
@@ -14,11 +12,9 @@ store = {
         ownerData,
       },
     },
-  currentSpots: [{spotData}]
-  reviews: {
-    // When on a single spot, use the spot slice.
-    spot: {
-      [reviewId]: {
+  currentSpots: [{spotData1}, {spotData2}]
+  reviewsState: {
+    reviews: [reviewId]: {
         reviewData,
         User: {
           userData,
@@ -28,7 +24,7 @@ store = {
       optionalOrderedList: [],
     },
     // When on the user's reviews, use the user slice.
-    user: {
+    userReviews: {
       [reviewId]: {
         reviewData,
         User: {
@@ -42,23 +38,19 @@ store = {
       optionalOrderedList: [],
     },
   },
-  bookings: {
-    user: {
-      [bookingId]: {
+  bookingsState: {
+    userBookings: {
+      Bookings: [
         bookingData,
         Spot: {
           spotData,
         },
-      },
-      optionalOrderedList: [],
+      ],
     },
-    // Note here that your responses can actually be different here as well.
-    // HINT: What information should you see if you own this spot? (Refer to API Docs).
-    spot: {
-      [bookingId]: {
+    spotBookings: {
+      Bookings: [
         bookingData,
-      },
-      optionalOrderedList: [],
+      ],
     },
   },
 };
