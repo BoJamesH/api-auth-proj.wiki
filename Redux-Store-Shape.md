@@ -1,16 +1,12 @@
 ```js
 store = {
   session: {},
-  spots: [
+  spotsState: [
       {
-        spotData,
+        spots: [{spotData}],
       },
-      // These optional ordered lists are for you to be able to store an order in which you want your data displayed.
-      // you can do this on the frontend instead of in your slice is state which is why it is optional.
-      optionalOrderedList: [],
     },
   ]
-    // Notice singleSpot has more data that the allSpots slice. Review your API Docs for more information.
     singleSpot: {
       spotData,
       SpotImages: [imagesData],
@@ -18,9 +14,7 @@ store = {
         ownerData,
       },
     },
-  currentSpots" [{spotData}]
-  // Again the idea here is two have separate slices for the different data responses you receive from your routes.
-  // For example, you could use each of these slices specifically for the component you are dealing with on the frontend.
+  currentSpots: [{spotData}]
   reviews: {
     // When on a single spot, use the spot slice.
     spot: {
