@@ -21,9 +21,7 @@ store = {
         },
         ReviewImages: [imagesData],
       },
-      optionalOrderedList: [],
     },
-    // When on the user's reviews, use the user slice.
     userReviews: {
       [reviewId]: {
         reviewData,
@@ -35,7 +33,6 @@ store = {
         },
         ReviewImages: [imagesData],
       },
-      optionalOrderedList: [],
     },
   },
   bookingsState: {
